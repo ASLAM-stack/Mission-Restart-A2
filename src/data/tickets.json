@@ -1,0 +1,110 @@
+[
+    {
+        "id": "TKT-001",
+        "title": "Cannot access account",
+        "description": "User is unable to log into their account despite resetting the password multiple times.",
+        "customer": "Alice Smith",
+        "priority": "High",
+        "status": "pending",
+        "createdAt": "2026-03-01T08:30:00Z"
+    },
+    {
+        "id": "TKT-002",
+        "title": "Payment failed",
+        "description": "Credit card payment for the premium plan failed with error code 402.",
+        "customer": "Bob Johnson",
+        "priority": "High",
+        "status": "pending",
+        "createdAt": "2026-03-02T10:15:00Z"
+    },
+    {
+        "id": "TKT-003",
+        "title": "Missing features in dashboard",
+        "description": "Analytics section is missing from the sidebar after the recent update.",
+        "customer": "Charlie Davis",
+        "priority": "Medium",
+        "status": "pending",
+        "createdAt": "2026-03-03T09:45:00Z"
+    },
+    {
+        "id": "TKT-004",
+        "title": "Email notifications not working",
+        "description": "Not receiving any email notifications for new messages.",
+        "customer": "Diana Prince",
+        "priority": "Medium",
+        "status": "pending",
+        "createdAt": "2026-03-03T11:20:00Z"
+    },
+    {
+        "id": "TKT-005",
+        "title": "Billing address update",
+        "description": "Need help updating the billing address on the invoice.",
+        "customer": "Evan Wright",
+        "priority": "Low",
+        "status": "pending",
+        "createdAt": "2026-03-04T14:10:00Z"
+    },
+    {
+        "id": "TKT-006",
+        "title": "API rate limit exceeded",
+        "description": "Getting 429 Too Many Requests consistently on the staging environment.",
+        "customer": "Fiona Gallagher",
+        "priority": "High",
+        "status": "pending",
+        "createdAt": "2026-03-04T15:30:00Z"
+    },
+    {
+        "id": "TKT-007",
+        "title": "App crashes on launch",
+        "description": "The Android app crashes immediately after the splash screen on Android 14.",
+        "customer": "George Miller",
+        "priority": "High",
+        "status": "pending",
+        "createdAt": "2026-03-04T16:00:00Z"
+    },
+    {
+        "id": "TKT-008",
+        "title": "Change subscription plan",
+        "description": "Request to downgrade the subscription from Pro to Basic.",
+        "customer": "Hannah Abbott",
+        "priority": "Low",
+        "status": "pending",
+        "createdAt": "2026-03-04T16:45:00Z"
+    },
+    {
+        "id": "TKT-009",
+        "title": "Integration issue with Slack",
+        "description": "The Slack bot fails to post messages to the designated channel.",
+        "customer": "Ian Malcolm",
+        "priority": "Medium",
+        "status": "pending",
+        "createdAt": "2026-03-05T08:00:00Z"
+    },
+    {
+        "id": "TKT-010",
+        "title": "Feature request: Dark mode",
+        "description": "Please add a dark mode option to the web interface.",
+        "customer": "Jane Doe",
+        "priority": "Low",
+        "status": "pending",
+        "createdAt": "2026-03-05T09:15:00Z"
+    },
+    {
+        "id": "TKT-011",
+        "title": "Two-factor authentication setup",
+        "description": "Need assistance setting up 2FA using Google Authenticator.",
+        "customer": "Kevin Hart",
+        "priority": "Low",
+        "status": "pending",
+        "createdAt": "2026-03-05T10:00:00Z"
+    },
+    {
+        "id": "TKT-012",
+        "title": "Account deletion request",
+        "description": "Please delete my account and all associated data in compliance with GDPR.",
+        "customer": "Laura Croft",
+        "priority": "High",
+        "status": "pending",
+        "createdAt": "2026-03-05T10:30:00Z"
+    }
+]
