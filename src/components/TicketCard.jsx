@@ -2,33 +2,51 @@ import React from 'react';
 
 const TicketCard = ({ ticket, onAddToProgress }) => {
     return (
-        <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-5 hover:shadow-md transition-shadow">
-            <div className="flex justify-between items-start mb-3">
-                <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-blue-100 text-blue-800">
-                    {ticket.id}
-                </span>
-                <span className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium ${ticket.priority === 'High' ? 'bg-red-100 text-red-800' :
-                        ticket.priority === 'Medium' ? 'bg-yellow-100 text-yellow-800' :
-                            'bg-green-100 text-green-800'
-                    }`}>
-                    {ticket.priority}
-                </span>
+        <div
+            className="bg-white rounded-md p-5 shadow-sm hover:shadow-md transition-shadow cursor-pointer flex flex-col justify-between h-full"
+            onClick={() => onAddToProgress(ticket)}
+        >
+            <div>
+                <div className="flex justify-between items-start mb-3">
+                    <h3 className="text-[15px] font-semibold text-gray-900 leading-tight">{ticket.title}</h3>
+
+                    {ticket.status === 'Open' ? (
+                        <span className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-[#dbf5e7] text-[#138e4a] ml-2 shrink-0">
+                            <span className="w-2 h-2 rounded-full bg-[#1bc664] mr-1.5"></span>
+                            Open
+                        </span>
+                    ) : (
+                        <span className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-[#fef3c7] text-[#d97706] ml-2 shrink-0">
+                            <span className="w-2 h-2 rounded-full bg-[#f59e0b] mr-1.5"></span>
+                            In- Progress
+                        </span>
+                    )}
+                </div>
+
+                <p className="text-gray-500 text-[13px] leading-relaxed mb-6 line-clamp-2">{ticket.description}</p>
             </div>
 
-            <h3 className="text-lg font-semibold text-gray-900 mb-2">{ticket.title}</h3>
-            <p className="text-gray-600 text-sm mb-4 line-clamp-2">{ticket.description}</p>
+            <div className="flex items-center justify-between text-[11px] mt-auto uppercase font-medium">
+                <div className="flex items-center space-x-3">
+                    <span className="text-gray-500">#{ticket.id}</span>
+                    <span className={`${ticket.priority === 'HIGH PRIORITY' ? 'text-red-500' :
+                            ticket.priority === 'MEDIUM PRIORITY' ? 'text-yellow-500' :
+                                'text-green-500'
+                        }`}>{ticket.priority}</span>
+                </div>
 
-            <div className="flex justify-between items-center text-sm text-gray-500 border-t border-gray-50 pt-3">
-                <span>👤 {ticket.customer}</span>
-                <span className="text-xs">{new Date(ticket.createdAt).toLocaleDateString()}</span>
+                <div className="flex items-center space-x-3 text-gray-500 capitalize font-normal">
+                    <span className="flex items-center">
+                        {ticket.customer}
+                    </span>
+                    <span className="flex items-center">
+                        <svg className="w-3 h-3 mr-1 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                        {ticket.createdAt}
+                    </span>
+                </div>
             </div>
-
-            <button
-                onClick={() => onAddToProgress(ticket)}
-                className="w-full mt-4 bg-gray-50 hover:bg-blue-50 text-blue-600 font-medium py-2 px-4 border border-blue-100 rounded-lg transition-colors text-sm"
-            >
-                Work on Ticket
-            </button>
         </div>
     );
 };

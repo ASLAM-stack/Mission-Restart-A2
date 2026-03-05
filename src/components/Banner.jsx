@@ -2,24 +2,27 @@ import React from 'react';
 
 const Banner = ({ inProgressCount, resolvedCount }) => {
     return (
-        <div className="bg-gradient-to-r from-blue-600 to-purple-600 text-white py-12 px-6 rounded-2xl shadow-lg mb-8 mx-auto max-w-7xl mt-6">
-            <div className="text-center">
-                <h2 className="text-3xl font-extrabold sm:text-4xl">Customer Support Dashboard</h2>
-                <p className="mt-4 text-lg text-blue-100 max-w-2xl mx-auto">
-                    Manage, track, and resolve customer issues efficiently. Real-time updates on ticket progress.
-                </p>
+        <div className="flex flex-col md:flex-row gap-6 mb-8 mt-6">
+            <div
+                className="flex-1 rounded-md p-10 text-center relative overflow-hidden bg-gradient-to-tr from-[#7a48fb] to-[#966bfa] shadow-sm flex flex-col items-center justify-center min-h-[160px]"
+            >
+                <div
+                    className="absolute inset-0 opacity-20"
+                    style={{ backgroundImage: 'url(/vector1.png)', backgroundSize: 'cover', backgroundPosition: 'center' }}
+                ></div>
+                <h2 className="text-white text-xl font-medium mb-2 relative z-10 tracking-wide">In-Progress</h2>
+                <p className="text-white text-5xl font-bold relative z-10">{inProgressCount}</p>
             </div>
 
-            <div className="mt-10 flex justify-center gap-6 sm:gap-12 flex-wrap">
-                <div className="bg-white/20 backdrop-blur-md px-6 py-4 rounded-xl border border-white/30 text-center min-w-[150px]">
-                    <p className="text-sm font-medium text-blue-100 uppercase tracking-widest">In Progress</p>
-                    <p className="mt-2 text-4xl font-bold">{inProgressCount}</p>
-                </div>
-
-                <div className="bg-white/20 backdrop-blur-md px-6 py-4 rounded-xl border border-white/30 text-center min-w-[150px]">
-                    <p className="text-sm font-medium text-blue-100 uppercase tracking-widest">Resolved</p>
-                    <p className="mt-2 text-4xl font-bold">{resolvedCount}</p>
-                </div>
+            <div
+                className="flex-1 rounded-md p-10 text-center relative overflow-hidden bg-gradient-to-tr from-[#1b9a76] to-[#24b288] shadow-sm flex flex-col items-center justify-center min-h-[160px]"
+            >
+                <div
+                    className="absolute inset-0 opacity-20"
+                    style={{ backgroundImage: 'url(/vector2.png)', backgroundSize: 'cover', backgroundPosition: 'center' }}
+                ></div>
+                <h2 className="text-white text-xl font-medium mb-2 relative z-10 tracking-wide">Resolved</h2>
+                <p className="text-white text-5xl font-bold relative z-10">{resolvedCount}</p>
             </div>
         </div>
     );
